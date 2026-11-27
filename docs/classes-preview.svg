@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="800" viewBox="0 0 1080 800" role="img" aria-labelledby="title description">
+  <title id="title">Book and Coffee class code preview</title>
+  <desc id="description">A dark editor-style view of the Book and Coffee implementations.</desc>
+  <rect width="1080" height="760" rx="12" fill="#1e1e1e"/>
+  <rect width="1080" height="42" rx="12" fill="#2d2d30"/>
+  <circle cx="22" cy="21" r="6" fill="#f14c4c"/>
+  <circle cx="44" cy="21" r="6" fill="#ffcc02"/>
+  <circle cx="66" cy="21" r="6" fill="#89d185"/>
+  <text x="540" y="26" text-anchor="middle" fill="#cccccc" font-family="monospace" font-size="14">Bookstore OOP Lab</text>
+  <text x="28" y="76" fill="#569cd6" font-family="monospace" font-size="16">lib/book.py</text>
+  <text x="48" y="103" fill="#569cd6" font-family="monospace" font-size="13">class Book:</text>
+  <text x="68" y="124" fill="#6a9955" font-family="monospace" font-size="12">"""Represent a book with a title and a validated page count."""</text>
+  <text x="68" y="145" fill="#dcdcaa" font-family="monospace" font-size="13">def __init__(self, title, page_count):</text>
+  <text x="88" y="166" fill="#d4d4d4" font-family="monospace" font-size="13">self.title = title</text>
+  <text x="88" y="187" fill="#d4d4d4" font-family="monospace" font-size="13">self.page_count = page_count</text>
+  <text x="68" y="208" fill="#c586c0" font-family="monospace" font-size="13">@property</text>
+  <text x="68" y="229" fill="#dcdcaa" font-family="monospace" font-size="13">def page_count(self):</text>
+  <text x="88" y="250" fill="#d4d4d4" font-family="monospace" font-size="13">return self._page_count</text>
+  <text x="68" y="271" fill="#c586c0" font-family="monospace" font-size="13">@page_count.setter</text>
+  <text x="68" y="292" fill="#dcdcaa" font-family="monospace" font-size="13">def page_count(self, value):</text>
+  <text x="88" y="313" fill="#dcdcaa" font-family="monospace" font-size="13">if isinstance(value, int) and not isinstance(value, bool):</text>
+  <text x="108" y="334" fill="#d4d4d4" font-family="monospace" font-size="13">self._page_count = value</text>
+  <text x="88" y="355" fill="#dcdcaa" font-family="monospace" font-size="13">else:</text>
+  <text x="108" y="376" fill="#ce9178" font-family="monospace" font-size="13">print("page_count must be an integer")</text>
+  <text x="68" y="397" fill="#dcdcaa" font-family="monospace" font-size="13">def turn_page(self):</text>
+  <text x="88" y="418" fill="#ce9178" font-family="monospace" font-size="13">print("Flipping the page...wow, you read fast!")</text>
+  <line x1="28" y1="440" x2="1052" y2="440" stroke="#3e3e42"/>
+  <text x="28" y="472" fill="#569cd6" font-family="monospace" font-size="16">lib/coffee.py</text>
+  <text x="48" y="499" fill="#569cd6" font-family="monospace" font-size="13">class Coffee:</text>
+  <text x="68" y="520" fill="#6a9955" font-family="monospace" font-size="12">"""Represent a coffee with a validated size and a price."""</text>
+  <text x="68" y="541" fill="#dcdcaa" font-family="monospace" font-size="13">def __init__(self, size, price):</text>
+  <text x="88" y="562" fill="#d4d4d4" font-family="monospace" font-size="13">self.size = size</text>
+  <text x="88" y="583" fill="#d4d4d4" font-family="monospace" font-size="13">self.price = price</text>
+  <text x="68" y="604" fill="#c586c0" font-family="monospace" font-size="13">@size.setter</text>
+  <text x="68" y="625" fill="#dcdcaa" font-family="monospace" font-size="13">def size(self, value):</text>
+  <text x="88" y="646" fill="#dcdcaa" font-family="monospace" font-size="13">if value in ("Small", "Medium", "Large"):</text>
+  <text x="108" y="667" fill="#d4d4d4" font-family="monospace" font-size="13">self._size = value</text>
+  <text x="88" y="688" fill="#dcdcaa" font-family="monospace" font-size="13">else:</text>
+  <text x="108" y="709" fill="#ce9178" font-family="monospace" font-size="13">print("size must be Small, Medium, or Large")</text>
+  <text x="68" y="730" fill="#dcdcaa" font-family="monospace" font-size="13">def tip(self):</text>
+  <text x="88" y="751" fill="#ce9178" font-family="monospace" font-size="13">print("This coffee is great, here’s a tip!")</text>
+  <text x="88" y="772" fill="#d4d4d4" font-family="monospace" font-size="13">self.price += 1</text>
+</svg>
